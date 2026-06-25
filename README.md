@@ -1,4 +1,4 @@
-Discord Scam AI Moderator
+Discord ScamGuardAI BERT
 
 This project is a Discord bot that uses a fine-tuned BERT model to detect scam and phishing messages in real time.
 
